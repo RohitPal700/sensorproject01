@@ -1,0 +1,10 @@
+pandas
+
+numpy 
+
+-e.  
+# directly install setpu.py  when install requirements.txt ///...
+# -e . means install the current project in editable mode.
+# It allows us to import our custom packages and reflect source code changes
+# without reinstalling the project every time.
+
